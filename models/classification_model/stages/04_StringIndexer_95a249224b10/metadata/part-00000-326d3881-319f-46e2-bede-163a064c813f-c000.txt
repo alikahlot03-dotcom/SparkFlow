@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1798104966672,"sparkVersion":"4.3.0","uid":"StringIndexer_95a249224b10","paramMap":{"handleInvalid":"keep","inputCol":"InvoiceDate","outputCol":"indexed_2"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_95a249224b10__output","stringOrderType":"frequencyDesc"}}

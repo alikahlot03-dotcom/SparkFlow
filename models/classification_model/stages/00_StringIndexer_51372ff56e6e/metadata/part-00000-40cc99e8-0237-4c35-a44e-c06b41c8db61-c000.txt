@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1798104960493,"sparkVersion":"4.3.0","uid":"StringIndexer_51372ff56e6e","paramMap":{"handleInvalid":"keep","inputCol":"StockCode","outputCol":"indexed_0"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_51372ff56e6e__output","stringOrderType":"frequencyDesc"}}
